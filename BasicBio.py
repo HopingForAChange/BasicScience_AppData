@@ -17,7 +17,7 @@ st.warning("-- Reproduction: All current organisms have evolved from certain anc
 st.info("-- Excretion: Every cell of every organism has various processes running in it every day. This processes may produce waste products,\nwhich, in excess, can harm the organism. Thus, the expulsion of harmful waste products from the organism's body has been essential in life's long\nsurvival on Earth. Animals use specialised organs like your liver for excretion, while plants use their stomata.")
 st.write("-- *Note that an organism does not need to satisfy all of these criteria to be considered alive. For example, cross-species\nhybrids cannot reproduce, and yet they are alive.*")
 st.info("The meanings of a few words mentioned above are:\n--An organism: A living being.\n--Cells: The basic building block of life. They are of 2 types, prokaryotic and eukaryotic. Prokaryotic cells do not have membrane bound organelles and a well defined nucleus, but eukaryotic cells do.\nCell organelles: Structures present within cells to let them perform their functions. They are bound to a protective membrane in eukaryotic cells.\n-- Unicellular organisms: Organisms made up of just 1 cell.\nMulticellular organism: Organisms made up of many cells.\nStomata: Pores found on the surfaces of leaves. They are used for gaseous exchange.\n--Oxygen: A colourless gas which supports burning and respiration.")
-st.header("\t\t\tAnd another thing...")
+st.header("\t\t\tAnd another thing is...")
 st.write("---\n---")
 st.header("**Classification!**")
 st.write("Biology groups every organism considered alive into multiple groups. This grouping is called classification.")
